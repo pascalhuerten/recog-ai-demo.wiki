@@ -1,0 +1,3 @@
+Die Funktion der Modulvorschläge nutzt eine Vektordatenbank die mit vereinheitlichten Modulbeschreibungen befüllt ist. Sie schlägt interne Module vor, die wahrscheinlich gut mit dem hochgeladenen externen Modul verglichen werden können. Basierend auf inhaltlicher und semantischer Ähnlichkeiten in den Modulbeschreibungen, bietet die App nützliche Empfehlungen.
+
+Die Vektordatenbank ist ein spezieller Datenspeicher, der Informationen in Form von Vektoren organisiert. Diese Vektoren repräsentieren semantische Eigenschaften der Modulbeschreibungen. Die semantische Ähnlichkeit bezieht sich darauf, wie ähnlich zwei oder mehr Module inhaltlich sind. Je näher ihre Vektoren in der Vektordatenbank liegen, desto ähnlicher sind sie inhaltlich.
